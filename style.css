@@ -1,0 +1,243 @@
+:root {
+  color-scheme: light;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7fb;
+  color: #1b1f26;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(980px, 94%);
+  margin: 24px auto;
+  padding: 20px 24px 32px;
+  background: #ffffff;
+  border: 1px solid #d7dce5;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(32, 45, 72, 0.08);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 10px 0 22px;
+  color: #5f6d7a;
+  line-height: 1.55;
+}
+
+.controls {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.control-row {
+  display: grid;
+  gap: 8px;
+}
+
+.control-row label {
+  font-weight: 600;
+}
+
+.control-row input,
+.control-row select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #c9d1dc;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.search-row {
+  grid-template-columns: minmax(180px, 1fr) auto;
+  align-items: end;
+}
+
+.location-input-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.location-results,
+.school-results {
+  background: #f7fafd;
+  border: 1px solid #d9e5ef;
+  border-radius: 14px;
+  padding: 12px;
+  min-height: 80px;
+}
+
+.location-item,
+.school-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.location-item:hover,
+.school-item:hover {
+  background: #eef6ff;
+}
+
+.location-item.selected,
+.school-item.selected {
+  background: #107cff;
+  color: white;
+  border-color: #0d69d4;
+}
+
+.search-row input,
+.location-input-row input {
+  width: 100%;
+}
+
+.search-row button,
+.actions button {
+  border: none;
+  background: #107cff;
+  color: white;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.search-row button:hover,
+.actions button:hover {
+  background: #0c6cd1;
+}
+
+.school-results {
+  background: #f7fafd;
+  border: 1px solid #d9e5ef;
+  border-radius: 14px;
+  padding: 12px;
+  min-height: 80px;
+}
+
+.school-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.school-item:hover {
+  background: #eef6ff;
+}
+
+.school-item.selected {
+  background: #107cff;
+  color: white;
+  border-color: #0d69d4;
+}
+
+.message {
+  min-height: 32px;
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  display: none;
+}
+
+.message.visible {
+  display: block;
+}
+
+.message.error {
+  background: #ffe6e6;
+  color: #9e1b1b;
+}
+
+.message.info {
+  background: #e9f3ff;
+  color: #1d4f9f;
+}
+
+.message.success {
+  background: #e8f9ec;
+  color: #1d6a2f;
+}
+
+.result-section {
+  margin-top: 18px;
+  padding: 18px;
+  background: #f7f9ff;
+  border: 1px solid #d7dce5;
+  border-radius: 16px;
+}
+
+.distance-text {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+  color: #1b1f26;
+}
+
+.map-link {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #107cff;
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+.map-link:hover {
+  background: #0c6cd1;
+}
+
+.hidden {
+  display: none;
+}
+
+.meal-section {
+  margin-top: 18px;
+}
+
+.meal-section.hidden {
+  display: none;
+}
+
+.week-range {
+  margin-bottom: 12px;
+  color: #505a68;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+thead th {
+  text-align: left;
+  padding: 14px 12px;
+  background: #f3f7fb;
+  border-bottom: 1px solid #d8dde5;
+  font-weight: 700;
+}
+
+tbody tr:not(:last-child) td {
+  border-bottom: 1px solid #e4e8ee;
+}
+
+td {
+  padding: 14px 12px;
+  vertical-align: top;
+  line-height: 1.5;
+}

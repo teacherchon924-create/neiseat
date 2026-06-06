@@ -1,0 +1,11 @@
+{
+  "name": "osm-distance-calculator",
+  "version": "1.0.0",
+  "description": "OpenStreetMap Nominatim 기반 거리 측정 웹 앱",
+  "scripts": {
+    "verify": "node verify.js"
+  },
+  "devDependencies": {
+    "electron": "^26.0.0"
+  }
+}
